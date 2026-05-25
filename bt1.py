@@ -1,15 +1,13 @@
-#bt2
+print("--- EMERGENCY TRIAGE SYSTEM ---")
+heart_rate = int(input("Enter patient's heart rate (bpm): "))
 
-def main():
-    print('--- HỆ THỐNG TIẾP NHẬN BỆNH NHÂN ---')
-    name_patient = input('Nhập tên bệnh nhân: ')
-    age = int(input('Mời bạn nhập tuổi: '))
-    symptom = input('Mời bạn nhập triệu chứng bệnh: ')
+if heart_rate > 120:
+    print("Priority: RED - Critical condition! Immediate action required.")
+elif heart_rate > 100:
+    print("Priority: YELLOW - Abnormal. Monitor closely.")
+elif heart_rate < 60:
+    print("Priority: BLUE - Bradycardia. Require ultrasound.")
+else:
+    print("Priority: GREEN - Stable. Please wait in the lobby.")
 
-    print('\n-- PHIẾU KHÁM BỆNH ---')
-    # Sửa lỗi: Truyền đúng biến vào từng dòng hiển thị tương ứng
-    print('Tên bệnh nhân:', name_patient)
-    print('Tuổi:', age)
-    print('Triệu chứng:', symptom)
-
-    main()
+print("Triage process completed.")
